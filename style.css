@@ -1,0 +1,105 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: 0.3s;
+    }
+
+    .container {
+      background: #fff;
+      width: 100%;
+      max-width: 420px;
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    /* Paragraph */
+    #textPara {
+      padding: 12px;
+      border-radius: 8px;
+      background: #f1f1f1;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    /* Highlight */
+    .highlight {
+      background: #fff3cd;
+      color: orange;
+      border: 1px solid #ffeeba;
+    }
+
+    /* Buttons */
+    .btn-group {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.03);
+    }
+
+    .add { background: #0d6efd; color: white; }
+    .remove { background: #dc3545; color: white; }
+    .toggle { background: #198754; color: white; }
+    .check { background: #6c757d; color: white; }
+
+    /* Buy button */
+    .buy-btn {
+      width: 100%;
+      background: #ff9800;
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .active-btn {
+      background: #2e7d32;
+      box-shadow: 0 0 10px rgba(46,125,50,0.6);
+    }
+
+    /* Dark Mode */
+    .dark-btn {
+      width: 100%;
+      background: #111;
+      color: white;
+    }
+
+    .dark-mode {
+      background: #121212;
+      color: white;
+    }
+
+    .dark-mode .container {
+      background: #1e1e1e;
+    }
+
+    .dark-mode #textPara {
+      background: #2a2a2a;
+    }
